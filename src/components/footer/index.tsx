@@ -118,6 +118,7 @@ const Footer: React.FC = () => {
         >
           Free For Charity
         </a>
+        , a registered nonprofit.
         {manageThisSiteHref() && (
           <>
             {' | '}
@@ -133,7 +134,6 @@ const Footer: React.FC = () => {
             </a>
           </>
         )}
-        , a registered nonprofit.
       </p>
     </footer>
   )
