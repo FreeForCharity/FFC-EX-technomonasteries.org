@@ -4,8 +4,7 @@ import Header from './../components/header'
 import Footer from './../components/footer'
 import CookieConsent from './../components/cookie-consent'
 import GoogleTagManager, { GoogleTagManagerNoScript } from './../components/google-tag-manager'
-import { metamorphous, novaFlat } from '@/lib/fonts'
-import { Modern_Antiqua } from 'next/font/google'
+import { metamorphous, novaFlat, modernAntiqua } from '@/lib/fonts'
 import { siteUrl } from '@/lib/site.config'
 
 // Get basePath for GitHub Pages deployment
@@ -15,12 +14,6 @@ const globalAssetVars = {
   '--booklet-tile-url': `url('${basePath}/img/bookletTile.jpg')`,
   '--gold-button-url': `url('${basePath}/img/goldBtn.png')`,
 } as React.CSSProperties
-
-const modernAntiqua = Modern_Antiqua({
-  weight: '400',
-  subsets: ['latin'],
-  variable: '--font-modern-antiqua',
-})
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
